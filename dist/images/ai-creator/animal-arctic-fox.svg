@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="aurora" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E2C4F"/>
+      <stop offset="50%" stop-color="#4B5D91"/>
+      <stop offset="100%" stop-color="#6B9080"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#aurora)"/>
+  <!-- Soft Aurora ribbons -->
+  <path d="M0 190 Q220 90 420 175 Q620 250 800 130 L800 260 Q580 320 380 245 Q180 170 0 270 Z" fill="#9FD3C7" opacity="0.35"/>
+  <path d="M0 140 Q250 220 500 120 Q680 60 800 150 L800 220 Q620 160 440 220 Q200 290 0 210 Z" fill="#C4B7F5" opacity="0.3"/>
+  <!-- Snow Hill -->
+  <path d="M0 440 Q380 370 800 450 L800 600 L0 600 Z" fill="#F2F6FA"/>
+  <!-- Curled White Arctic Fox -->
+  <ellipse cx="410" cy="405" rx="95" ry="62" fill="#FFFFFF" stroke="#CFDCE8" stroke-width="3"/>
+  <ellipse cx="470" cy="430" rx="75" ry="34" fill="#FAFBFD" stroke="#CFDCE8" stroke-width="2.5"/>
+  <circle cx="345" cy="340" r="46" fill="#FFFFFF" stroke="#CFDCE8" stroke-width="3"/>
+  <polygon points="314,312 308,266 342,298" fill="#FFFFFF" stroke="#CFDCE8" stroke-width="2.5"/>
+  <polygon points="354,300 374,262 384,310" fill="#FFFFFF" stroke="#CFDCE8" stroke-width="2.5"/>
+  <circle cx="330" cy="336" r="5" fill="#14213D"/>
+  <circle cx="362" cy="336" r="5" fill="#14213D"/>
+  <circle cx="344" cy="356" r="5.5" fill="#14213D"/>
+</svg>

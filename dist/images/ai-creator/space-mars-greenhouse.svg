@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="marssky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C96D51"/>
+      <stop offset="58%" stop-color="#EAB699"/>
+      <stop offset="100%" stop-color="#D98A6C"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#marssky)"/>
+  <!-- Martian Horizon -->
+  <path d="M0 430 Q180 370 360 420 Q560 465 800 390 L800 600 L0 600 Z" fill="#B5583D"/>
+  <!-- Geodesic Glass Dome -->
+  <path d="M130 480 C130 175, 670 175, 670 480 Z" fill="#FAF8F4" fill-opacity="0.88" stroke="#14213D" stroke-width="4"/>
+  <path d="M220 480 C220 220, 580 220, 580 480" fill="none" stroke="#93A8B8" stroke-width="3"/>
+  <line x1="400" y1="250" x2="400" y2="480" stroke="#93A8B8" stroke-width="3"/>
+  <line x1="160" y1="370" x2="640" y2="370" stroke="#93A8B8" stroke-width="3"/>
+  <!-- Warm Indoor Grow Lights -->
+  <circle cx="300" cy="310" r="24" fill="#FFD38E" opacity="0.85"/>
+  <circle cx="500" cy="310" r="24" fill="#FFD38E" opacity="0.85"/>
+  <!-- Thriving Green Planter Beds -->
+  <rect x="190" y="430" width="180" height="45" rx="8" fill="#8C5942"/>
+  <rect x="430" y="430" width="180" height="45" rx="8" fill="#8C5942"/>
+  <circle cx="240" cy="408" r="26" fill="#5E8774"/>
+  <circle cx="290" cy="398" r="32" fill="#73A18B"/>
+  <circle cx="340" cy="410" r="24" fill="#4A7360"/>
+  <circle cx="475" cy="408" r="26" fill="#5E8774"/>
+  <circle cx="525" cy="398" r="32" fill="#73A18B"/>
+  <circle cx="575" cy="410" r="24" fill="#4A7360"/>
+</svg>

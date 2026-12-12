@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DCEAF8"/>
+      <stop offset="65%" stop-color="#FAF8F4"/>
+      <stop offset="100%" stop-color="#F2E9DC"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="50%" cy="32%" r="48%">
+      <stop offset="0%" stop-color="#FFE6C7" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#FFE6C7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#sky)"/>
+  <rect width="800" height="600" fill="url(#sun)"/>
+  <!-- Glass Dome Arches -->
+  <path d="M80 510 C80 140, 720 140, 720 510" fill="none" stroke="#7A92AD" stroke-width="6"/>
+  <path d="M160 510 C160 190, 640 190, 640 510" fill="none" stroke="#9BB2C9" stroke-width="4"/>
+  <path d="M250 510 C250 240, 550 240, 550 510" fill="none" stroke="#B7C8D8" stroke-width="3"/>
+  <line x1="400" y1="150" x2="400" y2="510" stroke="#9BB2C9" stroke-width="3"/>
+  <!-- Timber mezzanine & bookshelves -->
+  <rect x="60" y="450" width="680" height="150" fill="#E8D8C3"/>
+  <rect x="110" y="340" width="120" height="110" rx="8" fill="#B57B52"/>
+  <rect x="122" y="356" width="96" height="16" fill="#5E8774"/>
+  <rect x="122" y="382" width="96" height="16" fill="#5B8CC4"/>
+  <rect x="122" y="408" width="96" height="16" fill="#DF7B54"/>
+  <rect x="570" y="340" width="120" height="110" rx="8" fill="#B57B52"/>
+  <rect x="582" y="356" width="96" height="16" fill="#7B6EC4"/>
+  <rect x="582" y="382" width="96" height="16" fill="#DF7B54"/>
+  <rect x="582" y="408" width="96" height="16" fill="#5E8774"/>
+  <!-- Indoor Olive Tree -->
+  <path d="M400 470 Q395 360 402 270" stroke="#70533C" stroke-width="14" stroke-linecap="round" fill="none"/>
+  <path d="M400 350 Q350 310 315 290" stroke="#70533C" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <path d="M400 330 Q450 295 485 280" stroke="#70533C" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <ellipse cx="400" cy="240" rx="95" ry="52" fill="#6D957F" opacity="0.9"/>
+  <ellipse cx="325" cy="275" rx="68" ry="40" fill="#82A892" opacity="0.92"/>
+  <ellipse cx="475" cy="270" rx="70" ry="40" fill="#5E8774" opacity="0.9"/>
+  <!-- Reading tables & warm lamps -->
+  <rect x="260" y="478" width="110" height="12" rx="4" fill="#8F5E3B"/>
+  <rect x="430" y="478" width="110" height="12" rx="4" fill="#8F5E3B"/>
+  <circle cx="315" cy="462" r="10" fill="#DF7B54"/>
+  <circle cx="485" cy="462" r="10" fill="#DF7B54"/>
+</svg>

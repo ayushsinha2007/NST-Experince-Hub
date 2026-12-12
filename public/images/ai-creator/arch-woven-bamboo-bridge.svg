@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="valley" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DCEAE3"/>
+      <stop offset="100%" stop-color="#FAF8F4"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#valley)"/>
+  <!-- Misty Hills & River -->
+  <path d="M0 320 Q220 220 420 310 Q640 210 800 290 L800 450 L0 450 Z" fill="#9BBBA8" opacity="0.6"/>
+  <rect x="0" y="420" width="800" height="180" fill="#BBD6EC"/>
+  <!-- Woven Bamboo Arch Bridge -->
+  <path d="M70 430 Q400 210 730 430" fill="none" stroke="#BA874E" stroke-width="22" stroke-linecap="round"/>
+  <path d="M70 400 Q400 175 730 400" fill="none" stroke="#9B6C3A" stroke-width="10" stroke-linecap="round"/>
+  <!-- Woven lattice ribs -->
+  <path d="M160 390 L220 300 L290 340 L360 255 L440 255 L510 340 L580 300 L640 390" fill="none" stroke="#14213D" stroke-width="3" opacity="0.5"/>
+</svg>

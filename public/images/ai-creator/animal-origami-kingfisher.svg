@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#FAF8F4"/>
+  <!-- Layered paper-cut backdrop circles -->
+  <circle cx="400" cy="300" r="230" fill="#EBF3FB"/>
+  <circle cx="420" cy="315" r="175" fill="#DCEAF8"/>
+  <!-- Reed stem -->
+  <path d="M140 470 Q390 420 680 490" stroke="#5E8774" stroke-width="10" stroke-linecap="round" fill="none"/>
+  <!-- Paper-cut Kingfisher -->
+  <polygon points="315,245 450,210 490,340 360,395" fill="#376496"/>
+  <polygon points="335,285 450,245 468,365 360,395" fill="#DF7B54"/>
+  <polygon points="270,220 355,190 365,260 295,270" fill="#5B8CC4"/>
+  <polygon points="180,235 280,218 282,248" fill="#14213D"/>
+  <polygon points="445,320 555,410 475,375" fill="#2A4E78"/>
+  <circle cx="318" cy="224" r="6" fill="#FFFFFF"/>
+  <circle cx="318" cy="224" r="3" fill="#14213D"/>
+</svg>

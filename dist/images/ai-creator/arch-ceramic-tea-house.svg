@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#FAF6EE"/>
+  <!-- Warm Sunlit Courtyard -->
+  <circle cx="620" cy="120" r="55" fill="#FBE3B5"/>
+  <rect x="0" y="445" width="800" height="155" fill="#EAE0D0"/>
+  <!-- Curved Terracotta Pavilion -->
+  <path d="M160 445 L160 270 Q400 190 640 270 L640 445 Z" fill="#D97D54" stroke="#14213D" stroke-width="3"/>
+  <rect x="235" y="295" width="330" height="150" rx="14" fill="#FDF9F2" stroke="#14213D" stroke-width="3"/>
+  <!-- Courtyard Olive Tree -->
+  <path d="M125 465 Q120 355 135 265" stroke="#6E5239" stroke-width="14" stroke-linecap="round" fill="none"/>
+  <ellipse cx="145" cy="235" rx="85" ry="48" fill="#6D957F"/>
+  <ellipse cx="95" cy="265" rx="52" ry="34" fill="#82A892"/>
+  <!-- Tea Table -->
+  <rect x="345" y="385" width="110" height="12" rx="4" fill="#8F5E3B"/>
+  <circle cx="400" cy="370" r="12" fill="#5E8774"/>
+</svg>

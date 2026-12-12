@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="himsky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#87B1DC"/>
+      <stop offset="60%" stop-color="#EBF3FB"/>
+      <stop offset="100%" stop-color="#FAF4E8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#himsky)"/>
+  <!-- Snowy Himalayan Peaks -->
+  <polygon points="0,380 170,150 340,380" fill="#DCE6F0"/>
+  <polygon points="170,150 230,232 175,215 125,240" fill="#FFFFFF"/>
+  <polygon points="240,380 450,115 660,380" fill="#C7D6E6"/>
+  <polygon points="450,115 520,210 460,192 395,215" fill="#FFFFFF"/>
+  <polygon points="520,380 700,175 800,310 800,380" fill="#DCE6F0"/>
+  <!-- Pine Ridge -->
+  <path d="M0 410 Q380 350 800 420 L800 600 L0 600 Z" fill="#5E8774"/>
+  <!-- Timber & Stone Innovation Studio -->
+  <rect x="200" y="370" width="400" height="125" rx="10" fill="#F4EFE6" stroke="#14213D" stroke-width="3"/>
+  <polygon points="175,375 400,295 625,375" fill="#B56E4B" stroke="#14213D" stroke-width="3"/>
+  <rect x="240" y="400" width="120" height="70" rx="6" fill="#8CC4F2" stroke="#14213D" stroke-width="2.5"/>
+  <rect x="385" y="400" width="175" height="70" rx="6" fill="#8CC4F2" stroke="#14213D" stroke-width="2.5"/>
+  <!-- Stone Terrace -->
+  <rect x="130" y="495" width="540" height="40" rx="8" fill="#D6CEC0" stroke="#14213D" stroke-width="2.5"/>
+</svg>

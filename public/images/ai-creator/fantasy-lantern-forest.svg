@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="twilight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E2B4D"/>
+      <stop offset="60%" stop-color="#334B6E"/>
+      <stop offset="100%" stop-color="#223632"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFD08A" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#FFD08A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#twilight)"/>
+  <!-- Mist layers -->
+  <ellipse cx="400" cy="390" rx="440" ry="90" fill="#5E8774" opacity="0.25"/>
+  <!-- Forest Trees -->
+  <path d="M90 600 L105 90 L145 90 L165 600 Z" fill="#18233C"/>
+  <path d="M220 600 L232 140 L256 140 L270 600 Z" fill="#233252"/>
+  <path d="M530 600 L544 130 L568 130 L580 600 Z" fill="#233252"/>
+  <path d="M645 600 L660 80 L700 80 L718 600 Z" fill="#18233C"/>
+  <!-- Mossy Trail -->
+  <path d="M260 600 Q370 480 390 420 Q410 480 540 600 Z" fill="#466958"/>
+  <path d="M315 600 Q385 500 398 440 Q415 500 485 600 Z" fill="#C7B69B" opacity="0.7"/>
+  <!-- Glowing Paper Lanterns -->
+  <circle cx="190" cy="270" r="78" fill="url(#glow1)"/>
+  <circle cx="400" cy="215" r="95" fill="url(#glow1)"/>
+  <circle cx="605" cy="280" r="76" fill="url(#glow1)"/>
+  <path d="M135 160 Q400 245 665 170" fill="none" stroke="#14213D" stroke-width="3"/>
+  <rect x="172" y="242" width="36" height="48" rx="14" fill="#FFB36B" stroke="#14213D" stroke-width="2.5"/>
+  <rect x="378" y="182" width="44" height="58" rx="16" fill="#FFC580" stroke="#14213D" stroke-width="2.5"/>
+  <rect x="587" y="252" width="36" height="48" rx="14" fill="#FFB36B" stroke="#14213D" stroke-width="2.5"/>
+  <!-- Soft firefly bokeh -->
+  <circle cx="310" cy="360" r="4" fill="#FFE0A3"/>
+  <circle cx="465" cy="340" r="5" fill="#FFE0A3"/>
+  <circle cx="355" cy="410" r="3.5" fill="#9FD3C7"/>
+  <circle cx="445" cy="435" r="4" fill="#9FD3C7"/>
+</svg>

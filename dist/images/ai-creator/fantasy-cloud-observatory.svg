@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="sky2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6B7DB3"/>
+      <stop offset="55%" stop-color="#E7C2B8"/>
+      <stop offset="100%" stop-color="#FAF0E4"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#sky2)"/>
+  <!-- Pastel clouds -->
+  <ellipse cx="160" cy="470" rx="180" ry="65" fill="#FFFFFF" opacity="0.88"/>
+  <ellipse cx="380" cy="510" rx="220" ry="75" fill="#FAF8F4" opacity="0.94"/>
+  <ellipse cx="640" cy="470" rx="190" ry="68" fill="#FFFFFF" opacity="0.88"/>
+  <!-- Cliff & Grassy Terrace -->
+  <path d="M240 540 L270 360 Q400 340 530 360 L560 540 Z" fill="#5D6B7D"/>
+  <ellipse cx="400" cy="360" rx="145" ry="26" fill="#6D957F"/>
+  <!-- Stone Observatory Tower -->
+  <rect x="330" y="220" width="140" height="140" rx="8" fill="#F4EFE6" stroke="#14213D" stroke-width="3"/>
+  <!-- Brass Dome -->
+  <path d="M320 225 C320 120, 480 120, 480 225 Z" fill="#DF8F5B" stroke="#14213D" stroke-width="3"/>
+  <!-- Telescope -->
+  <g transform="translate(420, 160) rotate(-28)">
+    <rect x="0" y="-12" width="115" height="24" rx="6" fill="#14213D"/>
+    <rect x="95" y="-16" width="26" height="32" rx="4" fill="#E8B878" stroke="#14213D" stroke-width="2.5"/>
+  </g>
+  <circle cx="400" cy="290" r="24" fill="#5B8CC4" stroke="#14213D" stroke-width="3"/>
+  <!-- Stars -->
+  <circle cx="140" cy="110" r="3" fill="#FFFDF7"/>
+  <circle cx="240" cy="70" r="4" fill="#FFFDF7"/>
+  <circle cx="620" cy="95" r="3.5" fill="#FFFDF7"/>
+  <circle cx="690" cy="160" r="2.5" fill="#FFFDF7"/>
+</svg>

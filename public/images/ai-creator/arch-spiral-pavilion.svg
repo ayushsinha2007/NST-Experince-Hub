@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#EEF4FA"/>
+  <!-- Reflecting Pool -->
+  <rect x="0" y="430" width="800" height="170" fill="#B7D2EB"/>
+  <line x1="120" y1="480" x2="680" y2="480" stroke="#FFFFFF" stroke-width="3" opacity="0.55"/>
+  <!-- Sweeping Cedar Pavilion -->
+  <path d="M110 430 C160 220, 440 165, 690 310 C610 340, 460 325, 390 430 Z" fill="#C98758" stroke="#14213D" stroke-width="3"/>
+  <path d="M190 430 C235 280, 440 240, 620 355 L620 430 Z" fill="#FAF8F4" stroke="#14213D" stroke-width="3"/>
+  <!-- Glass Ribs -->
+  <line x1="300" y1="312" x2="300" y2="430" stroke="#5B8CC4" stroke-width="4"/>
+  <line x1="390" y1="292" x2="390" y2="430" stroke="#5B8CC4" stroke-width="4"/>
+  <line x1="480" y1="304" x2="480" y2="430" stroke="#5B8CC4" stroke-width="4"/>
+  <!-- Stone walkway -->
+  <polygon points="80,600 220,430 330,430 250,600" fill="#EFEAE0"/>
+</svg>

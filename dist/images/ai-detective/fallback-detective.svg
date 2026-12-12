@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#E8F0F8"/>
+  <rect x="140" y="120" width="520" height="360" rx="24" fill="#FFFFFF" stroke="#14213D" stroke-width="4"/>
+  <path d="M210 400 L330 270 L430 360 L510 290 L590 400 Z" fill="#E8F0F8" stroke="#4A80B8" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="290" cy="215" r="32" fill="#FDF0E9" stroke="#DF7B54" stroke-width="3"/>
+  <text x="400" y="452" text-anchor="middle" fill="#14213D" font-family="sans-serif" font-size="22" font-weight="700">
+    Local image preview unavailable
+  </text>
+</svg>

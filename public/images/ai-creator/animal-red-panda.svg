@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="mist" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DCEAE3"/>
+      <stop offset="100%" stop-color="#FAF7F0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#mist)"/>
+  <!-- Bamboo stalks in soft mist -->
+  <rect x="110" y="0" width="22" height="600" fill="#8EB59E" opacity="0.5"/>
+  <rect x="650" y="0" width="26" height="600" fill="#8EB59E" opacity="0.45"/>
+  <rect x="570" y="0" width="18" height="600" fill="#A9C9B6" opacity="0.45"/>
+  <!-- Mossy Branch -->
+  <path d="M40 420 Q360 360 760 445" stroke="#6B513E" stroke-width="34" stroke-linecap="round" fill="none"/>
+  <path d="M160 398 Q360 356 540 396" stroke="#6D957F" stroke-width="14" stroke-linecap="round" fill="none"/>
+  <!-- Striped Tail -->
+  <path d="M430 355 Q560 375 615 445" stroke="#C85D3B" stroke-width="46" stroke-linecap="round" fill="none"/>
+  <path d="M510 375 Q535 385 545 395" stroke="#5A2B1D" stroke-width="46" stroke-linecap="butt" fill="none"/>
+  <!-- Red Panda Body & Face -->
+  <ellipse cx="380" cy="330" rx="88" ry="62" fill="#C85D3B"/>
+  <circle cx="310" cy="272" r="56" fill="#D46B46"/>
+  <circle cx="272" cy="230" r="18" fill="#FAF8F4"/>
+  <circle cx="348" cy="230" r="18" fill="#FAF8F4"/>
+  <ellipse cx="310" cy="290" rx="34" ry="24" fill="#FAF8F4"/>
+  <circle cx="290" cy="268" r="7" fill="#14213D"/>
+  <circle cx="330" cy="268" r="7" fill="#14213D"/>
+  <circle cx="310" cy="285" r="7" fill="#14213D"/>
+</svg>
