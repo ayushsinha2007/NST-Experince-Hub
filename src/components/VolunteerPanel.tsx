@@ -65,9 +65,9 @@ export function VolunteerPanel({
       aria-modal="true"
       aria-labelledby="volunteer-panel-title"
     >
-      <div className="max-h-[90dvh] w-full max-w-xl overflow-y-auto rounded-3xl border border-border-warm bg-paper p-5 shadow-xl sm:p-7">
+      <div className="max-h-[92dvh] w-full max-w-xl overflow-y-auto rounded-3xl border border-border-warm bg-paper p-5 shadow-xl sm:p-6">
         {/* Header */}
-        <div className="flex items-start justify-between gap-4 border-b border-border-warm pb-4">
+        <div className="flex items-start justify-between gap-4 border-b border-border-warm pb-3.5">
           <div>
             <p className="text-xs font-bold tracking-wider text-muted-ink uppercase">
               Event Operations
@@ -190,8 +190,8 @@ export function VolunteerPanel({
         </div>
 
         {/* Launch an Activity + Anonymous Usage Counts */}
-        <div className="mt-6">
-          <div className="mb-2.5 flex items-center justify-between">
+        <div className="mt-4">
+          <div className="mb-2 flex items-center justify-between">
             <h3 className="flex items-center gap-2 font-display text-sm font-bold text-navy">
               <BarChart3 className="h-4 w-4 text-muted-ink" aria-hidden="true" />
               <span>Launch Activity & Anonymous Counts</span>
@@ -205,7 +205,7 @@ export function VolunteerPanel({
             {ACTIVITIES.map((activity) => (
               <div
                 key={activity.id}
-                className="flex flex-wrap items-center justify-between gap-2 px-3.5 py-2.5"
+                className="flex flex-wrap items-center justify-between gap-2 px-3.5 py-2"
               >
                 <div className="flex items-center gap-2.5">
                   <span
@@ -236,7 +236,7 @@ export function VolunteerPanel({
         </div>
 
         {/* Reset All Session Data */}
-        <div className="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-border-warm pt-4">
+        <div className="mt-4 flex flex-wrap items-center justify-between gap-3 border-t border-border-warm pt-3.5">
           <p className="text-xs text-muted-ink">Shortcut: press Shift + V anytime</p>
           <button
             type="button"

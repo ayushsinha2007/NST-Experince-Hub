@@ -193,7 +193,7 @@ export function AIDetectiveActivity({
               onError={() =>
                 setFailedImageIds((prev) => ({ ...prev, [current.id]: true }))
               }
-              className="max-h-[380px] w-full rounded-xl object-contain"
+              className="max-h-[300px] w-full rounded-xl object-contain sm:max-h-[330px]"
             />
           </div>
 
